@@ -1,0 +1,8 @@
+{
+  "name": "diff-speed-01-run-20261126",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "grade-local": "node cli/makefun.mjs grade-local --kit . --bot ."
+  }
+}
